@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.controller.MainController">
+
+    <!-- TITRE -->
+    <top>
+        <Label text="XML ⇄ JSON Converter"
+               BorderPane.alignment="CENTER"
+               style="-fx-font-size:24px;
+                      -fx-font-weight:bold;
+                      -fx-padding:15;
+                      -fx-text-fill:#2c3e50;"/>
+    </top>
+
+    <!-- CONTENU PRINCIPAL -->
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <!-- IMPORT / EXPORT -->
+           <HBox spacing="10" alignment="CENTER">
+    <VBox.margin>
+        <Insets top="0" right="0" bottom="15" left="0"/>
+    </VBox.margin>
+
+    <Button text="📂 Importer"
+            onAction="#importFile"/>
+
+    <Button text="💾 Exporter"
+            onAction="#exportFile"/>
+
+    <Button text="📜 Historique"
+        onAction="#openHistory"
+        style="-fx-background-color:#9b59b6;-fx-text-fill:white;"/>
+
+   </HBox>
+
+            <!-- ZONES TEXTE -->
+            <GridPane hgap="10" vgap="10">
+                <TextArea fx:id="inputArea"
+                          prefWidth="400"
+                          prefHeight="300"
+                          promptText="Entrée XML ou JSON"
+                          GridPane.columnIndex="0"
+                          GridPane.rowIndex="0"/>
+
+                <TextArea fx:id="outputArea"
+                          prefWidth="400"
+                          prefHeight="300"
+                          promptText="Résultat"
+                          GridPane.columnIndex="1"
+                          GridPane.rowIndex="0"/>
+            </GridPane>
+
+            <!-- CONVERSION -->
+            <HBox spacing="10" alignment="CENTER">
+            <Button text="🔄Convert "
+             style="-fx-background-color:#8e44ad;-fx-text-fill:white;"
+             onAction="#autoConvert"/>
+
+                <Button text="🗑 Effacer"
+                        style="-fx-background-color:#e74c3c;-fx-text-fill:white;"
+                        onAction="#clear"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

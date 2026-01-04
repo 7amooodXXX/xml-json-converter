@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.controller.HistoryController">
+
+    <top>
+        <Label text="Historique des conversions"
+               BorderPane.alignment="CENTER"
+               style="-fx-font-size:22px;
+                      -fx-font-weight:bold;
+                      -fx-padding:15;
+                      -fx-text-fill:#2c3e50;"/>
+    </top>
+
+    <center>
+        <TableView fx:id="table">
+            <columns>
+                <TableColumn fx:id="dateCol" text="Date" prefWidth="250"/>
+                <TableColumn fx:id="beforeCol" text="Type avant" prefWidth="150"/>
+                <TableColumn fx:id="afterCol" text="Type après" prefWidth="150"/>
+                <TableColumn fx:id="downloadCol" text="Télécharger" prefWidth="120"/>
+
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>
