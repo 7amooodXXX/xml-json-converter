@@ -16,3 +16,9 @@ JavaFX desktop application that allows:
 ## How to run
 ```bash
 mvn clean javafx:run
+
+## 🎥 Demo Video
+
+▶️ Lien Google Drive :
+https://drive.google.com/file/d/XXXX/view
+
